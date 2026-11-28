@@ -42,18 +42,23 @@ explores the project, edits files and runs commands, and shows every step as it 
 
 [Website](https://codezal.com) · [Documentation](https://github.com/esmworks/codezal#readme)
 
-### [OpenAssist](https://github.com/esmworks/OpenAssist)
+### [Leaf Bot](https://github.com/esmworks/leafbot)
 
-Self-hosted personal AI agents: bots that live on your server, keep working while your computer is
-off, and use your Mac as a limb.
+A self-hosted AI assistant: a small team of bots, each with its own instructions, memory, files,
+schedule and permissions, running on a server you control and reachable from the desktop app, a
+browser, your phone or a chat app you already use.
 
-- Every action with side effects asks you first, from a one-tap card in Telegram
-- A run waiting for approval parks and picks up where it left off, even hours later
-- Gmail and Calendar through an MCP gateway, routines on a schedule, persistent memory
-- A SwiftUI Mac app that lends its tools only while it is connected
-- Go and PostgreSQL, bring your own model, Apache-2.0
+- Claude through the Claude Agent SDK, or other providers' models with your own key or your ChatGPT or Copilot plan
+- Bots ask before using a tool you have not allowed, and a turn can be taken back
+- Routines on a schedule or from webhooks, memory kept across chats, a browser of its own for each bot
+- Remote MCP connections, plus Telegram, WhatsApp and Slack
+- Invite people to your server; each person's conversations, notes and connections stay theirs
+- Desktop app for macOS, Windows and Linux, Docker on a Linux host, and a phone app for iOS and Android
+- In 15 languages, under the PolyForm Noncommercial License 1.0.0
 
-[Documentation](https://github.com/esmworks/OpenAssist#readme)
+[Website](https://www.leafbot.app) ·
+[Latest release](https://github.com/esmworks/leafbot/releases/latest) ·
+[Documentation](https://github.com/esmworks/leafbot#readme)
 
 ## Get involved
 
